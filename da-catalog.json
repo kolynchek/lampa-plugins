@@ -1,0 +1,21 @@
+{
+  "entries": [],
+  "samples": [
+    {
+      "title": "Тест — 4K H264",
+      "url": "https://kolynchek.github.io/lampa-plugins/h264.mp4"
+    },
+    {
+      "title": "Тест — 4K HEVC",
+      "url": "https://kolynchek.github.io/lampa-plugins/hevc.mp4"
+    },
+    {
+      "title": "Тест — 4K HEVC 10-bit",
+      "url": "https://kolynchek.github.io/lampa-plugins/hevc10.mp4"
+    },
+    {
+      "title": "Тест — HLS",
+      "url": "https://kolynchek.github.io/lampa-plugins/master.m3u8"
+    }
+  ]
+}
